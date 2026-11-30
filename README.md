@@ -4,7 +4,7 @@ Repository ini berisi kumpulan tugas dan project praktikum **Pemrograman Web** m
 
 - **Nama / NIM:** Andra Syailendra P (`2318901`)
 - **Kelas:** A
-- **Pengajar:** Ikhwaan Pratama (`2418060`)
+- **ASISTENSI:** Maya (`2418`)
 
 ---
 
